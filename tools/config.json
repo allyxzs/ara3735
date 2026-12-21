@@ -1,0 +1,33 @@
+{
+ "n": 3735,
+ "name": "Leap Years & Year Length Cycle Planner",
+ "function": "plans cycles over leap-year cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#2dd4bf",
+ "layout": "orbit",
+ "port": 37350,
+ "defaults": [
+  1461.0,
+  365.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  4.0,
+  1464.0,
+  1479.0,
+  209.14
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 m0 -6 a6 6 0 0 1 6 6 a12 12 0 0 1 -12 12 a24 24 0 0 1 -24 -24 a42 42 0 0 1 42 -42\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"7\"/></svg>"
+}
