@@ -1,0 +1,10 @@
+name: ara3735
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leap Years & Year Length Cycle Planner — plans cycles over leap-year cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3735, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3735:
+    main: src/main.cr
